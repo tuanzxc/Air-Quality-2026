@@ -25,8 +25,6 @@ trời.
 
 Thành phần                     Chức năng
 
-\---
-
 ESP32-WROOM-32                 Vi điều khiển trung tâm, xử lý và truyền dữ liệu
 SDS011                         Đo nồng độ bụi PM2.5 và PM10
 DHT11                          Đo nhiệt độ và độ ẩm không khí
